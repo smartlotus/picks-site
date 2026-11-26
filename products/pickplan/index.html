@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>PickPlan — 做计划，说大白话</title>
+  <meta name="description" content="PickPlan 是黑白极简的 iOS 计划应用：一句话拆成任务，六个智能分组，提醒、专注与本地备份。来自 Picks。" />
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" href="/media/icon-pickplan.webp" type="image/webp" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/picks-serif-sc.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://picks-pickplan.pages.dev/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://picks-pickplan.pages.dev/" />
+  <link rel="alternate" hreflang="en" href="https://picks-pickplan.pages.dev/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://picks-pickplan.pages.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PickPlan — 做计划，说大白话" />
+  <meta property="og:description" content="PickPlan 是黑白极简的 iOS 计划应用：一句话拆成任务，六个智能分组，提醒、专注与本地备份。来自 Picks。" />
+  <meta property="og:image" content="https://picks-pickplan.pages.dev/og.png" />
+  <meta property="og:url" content="https://picks-pickplan.pages.dev/" />
+  <meta property="og:site_name" content="Picks" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="product product--pickplan" data-product="pickplan">
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="grain" aria-hidden="true"></div>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label"></span></span></div>
+
+  <header class="nav" data-nav>
+    <div class="crumbs"><a class="brand" href="https://picks-studio.pages.dev/" data-leave="picks" aria-label="回到 Picks"><span class="mark" aria-hidden="true"><svg viewBox="0 0 156 156"><path d="M0 138.5 C27 106.5 61 79 100 79 C123 79 139 92 144 108 Q145.5 114 139.5 111 C132 104.5 116 103 104.5 111.5 C94.5 119.5 88 130 87.5 142 L88 156 L0 156 Z"/></svg></span><span class="brand__word">Picks</span></a><span class="crumbs__sep" aria-hidden="true">/</span><a class="crumbs__app" href="#top" data-link><img src="/media/icon-pickplan.webp" alt="" width="22" height="22" />PickPlan</a></div>
+    <nav class="nav__links" aria-label="PickPlan"><a href="#features" data-link>功能</a><a href="#details" data-link>细节</a><a href="#film" data-link>影片</a><a href="#install" data-link>安装</a></nav>
+    <a class="lang" href="/en/" hreflang="en" lang="en" aria-label="English"><span class="on">中</span><i></i><span class="">EN</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--product" id="top" data-scene="pickplan" data-theme="black"><div class="bg" aria-hidden="true"></div>
+      <div class="hero__inner content">
+        <div class="hero__top"><p class="hero__hint mono" data-intro>计划 · iPhone · iPad</p></div>
+        <div class="hero__bottom">
+          <h1 class="pname display" aria-label="PickPlan" style="--len:8"><span aria-hidden="true"><span class="wm-ch">P</span><span class="wm-ch">i</span><span class="wm-ch">c</span><span class="wm-ch">k</span><span class="wm-ch">P</span><span class="wm-ch">l</span><span class="wm-ch">a</span><span class="wm-ch">n</span></span></h1>
+          <div class="hero__copy">
+            <img class="picon" src="/media/icon-pickplan.webp" alt="" width="64" height="64" data-intro />
+            <p class="hero__title serif-cn" data-split>做计划，说大白话。</p>
+            <p class="hero__sub" data-intro>说一句话，剩下的交给它。</p>
+            <div class="actions" data-intro><a class="btn btn--solid" href="#film" data-link>观看影片<span class="btn__arrow">↓</span></a><a class="btn btn--ghost" href="#install" data-link>如何安装</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--pickplan chapter--solo" id="features" data-scene="collection" data-theme="black" data-features="4"><div class="bg" aria-hidden="true"></div>
+      <div class="sticky content"><div class="chapter__grid wrap">
+        <div class="chapter__text">
+          <p class="eyebrow mono">功能</p>
+          <h2 class="solo__title serif-cn" data-split>一句话，变成计划。</h2>
+          <ol class="features" data-reveal><li class="feature is-active"><span class="feature__n">i</span><div><h3>说大白话</h3><p>“明早九点交周报，周五前订机票”，拆成两条带时间的任务。断网也能解析。</p></div><span class="feature__bar"></span></li><li class="feature"><span class="feature__n">ii</span><div><h3>六个智能分组</h3><p>已逾期、今天、明天、之后、无时间、已完成。</p></div><span class="feature__bar"></span></li><li class="feature"><span class="feature__n">iii</span><div><h3>提醒与专注</h3><p>本地通知、截止提醒，和一段安静的专注计时。</p></div><span class="feature__bar"></span></li><li class="feature"><span class="feature__n">iv</span><div><h3>本地数据</h3><p>定时自动备份，快照一键回滚，Android 旧备份也能导入。</p></div><span class="feature__bar"></span></li></ol>
+        </div>
+        <div class="chapter__stage"><div class="device device--plan" data-tilt><div class="device__screen plan">
+          <div class="screen is-active plan-ai" data-state="0">
+            <div class="plan__bar"><b>AI 帮做</b><span class="plan__pill mono">离线解析</span></div>
+            <div class="plan-ai__msg"><span class="plan-ai__typed" data-type="明早九点交周报，周五前订机票">明早九点交周报，周五前订机票</span><i class="caret"></i></div>
+            <p class="plan-ai__hint">整理成草稿了，确认后加入计划。</p>
+            <div class="draft"><span class="box"></span><div><b>交周报</b><small>提醒 · 明天 09:00</small></div><span class="draft__add">加入</span></div>
+            <div class="draft"><span class="box"></span><div><b>订机票</b><small class="due">截止 · 周五</small></div><span class="draft__add">加入</span></div>
+            <div class="plan__tabs"><span>自己做</span><span class="on">AI 帮做</span><span>本地数据</span></div>
+          </div>
+          <div class="screen plan-list" data-state="1">
+            <div class="plan__bar"><b>Pickplan</b><span class="plan__icons"><i></i><i></i><i></i></span></div>
+            <p class="group due">已逾期 <span>1</span></p>
+            <div class="task"><span class="box"></span><div><b>回复房东的消息</b><small class="due">截止 · 昨天</small></div></div>
+            <p class="group">今天 · 周三 <span>2 / 3</span></p>
+            <div class="task done"><span class="box"></span><div><b>早上买咖啡豆</b><small>提醒 08:00</small></div></div>
+            <div class="task done"><span class="box"></span><div><b>交周报</b><small>提醒 09:00</small></div></div>
+            <div class="task" data-tick><span class="box"></span><div><b>给妈妈打电话</b><small>提醒 19:30</small></div></div>
+            <p class="group">明天 · 周四 <span>1</span></p>
+            <div class="task"><span class="box"></span><div><b>订周五的机票</b><small class="due">截止 · 周五</small></div></div>
+            <span class="plan__new">+ 新任务</span>
+            <div class="plan__tabs"><span class="on">自己做</span><span>AI 帮做</span><span>本地数据</span></div>
+          </div>
+          <div class="screen plan-focus" data-state="2">
+            <div class="plan__bar"><b>专注</b><span class="plan__pill mono">⌘F</span></div>
+            <div class="focus"><svg class="focus__ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" class="prog" pathLength="100"/></svg><div class="focus__time"><b class="mono" data-focus-time>24:59</b><small>交周报</small></div></div>
+            <div class="focus__chips"><span>提醒 09:00</span><span class="due">截止 今天</span></div>
+            <div class="toast">🔔 本地通知已开启</div>
+            <div class="plan__tabs"><span class="on">自己做</span><span>AI 帮做</span><span>本地数据</span></div>
+          </div>
+          <div class="screen plan-vault" data-state="3">
+            <div class="plan__bar"><b>本地数据</b><span class="plan__pill mono">.pickplan.json</span></div>
+            <div class="vstats"><div><b>23</b><small>待办</small></div><div><b>12</b><small>快照</small></div><div><b>148 KB</b><small>占用</small></div></div>
+            <div class="vtoggle" data-row><div><b>定时自动备份</b><small>每 6 小时 · 保留 20 份</small></div><span class="switch on"></span></div>
+            <div class="vrow" data-row><span class="vdot"></span><div><b>今天 09:00</b><small>自动</small></div><span class="vgo">↺</span></div><div class="vrow" data-row><span class="vdot"></span><div><b>昨天 21:30</b><small>退到后台</small></div><span class="vgo">↺</span></div><div class="vrow" data-row><span class="vdot pin"></span><div><b>11月23日</b><small>已置顶</small></div><span class="vgo">↺</span></div>
+            <div class="vbtns" data-row><span class="on">导出备份</span><span>导入</span></div>
+            <div class="plan__tabs"><span>自己做</span><span>AI 帮做</span><span class="on">本地数据</span></div>
+          </div>
+          <span class="island"></span></div></div></div>
+      </div></div>
+    </section>
+
+    <section class="band band--pickplan" data-scene="collection" data-theme="black"><div class="bg" aria-hidden="true"></div>
+      <div class="content wrap band__inner"><p class="eyebrow mono">AI</p><div class="marquee" aria-hidden="true"><div class="marquee__row" data-marquee="1"><span><em class="display">DeepSeek</em><i>·</i><em class="display">Kimi</em><i>·</i><em class="display">Qwen</em><i>·</i><em class="display">GLM</em><i>·</i><em class="display">SiliconFlow</em><i>·</i><em class="display">OpenAI</em><i>·</i><em class="display">Custom</em><i>·</i><em class="display">DeepSeek</em><i>·</i><em class="display">Kimi</em><i>·</i><em class="display">Qwen</em><i>·</i><em class="display">GLM</em><i>·</i><em class="display">SiliconFlow</em><i>·</i><em class="display">OpenAI</em><i>·</i><em class="display">Custom</em></span></div><div class="marquee__row" data-marquee="-1"><span><em class="display-it">DeepSeek</em><i>·</i><em class="display-it">Kimi</em><i>·</i><em class="display-it">Qwen</em><i>·</i><em class="display-it">GLM</em><i>·</i><em class="display-it">SiliconFlow</em><i>·</i><em class="display-it">OpenAI</em><i>·</i><em class="display-it">Custom</em><i>·</i><em class="display-it">DeepSeek</em><i>·</i><em class="display-it">Kimi</em><i>·</i><em class="display-it">Qwen</em><i>·</i><em class="display-it">GLM</em><i>·</i><em class="display-it">SiliconFlow</em><i>·</i><em class="display-it">OpenAI</em><i>·</i><em class="display-it">Custom</em></span></div></div><p class="band__text serif-cn" data-reveal>七家 AI 预设，或者完全离线。</p><p class="sr-only">DeepSeek, Kimi, Qwen, GLM, SiliconFlow, OpenAI, Custom</p></div>
+    </section>
+
+    <section class="details" id="details" data-scene="collection" data-theme="paper"><div class="bg" aria-hidden="true"></div>
+      <div class="content wrap">
+        <p class="eyebrow mono">细节</p>
+        <ul class="facts"><li class="fact" data-reveal><p class="fact__v display"><b data-count="6">6</b></p><p class="fact__l">智能分组</p></li><li class="fact" data-reveal><p class="fact__v display"><b data-count="7">7</b></p><p class="fact__l">AI 厂商预设</p></li><li class="fact" data-reveal><p class="fact__v display"><b>离线</b></p><p class="fact__l">大白话解析</p></li><li class="fact" data-reveal><p class="fact__v display"><b>SHA</b><i>-256</i></p><p class="fact__l">校验备份</p></li><li class="fact" data-reveal><p class="fact__v display"><b>⌘N</b></p><p class="fact__l">iPad 快捷键</p></li><li class="fact" data-reveal><p class="fact__v display"><b>$0</b></p><p class="fact__l">安装费用</p></li></ul>
+      </div>
+    </section>
+
+    <section class="cinema" id="film" data-scene="collection" data-theme="black"><div class="bg" aria-hidden="true"></div>
+      <div class="content wrap">
+        <div class="cinema__head"><p class="eyebrow mono">影片</p><h2 class="cinema__title serif-cn" data-split>看看 PickPlan</h2></div>
+        <div class="cinema__frame" data-cinema>
+          <video class="cinema__video" preload="none" playsinline poster="/media/poster-pickplan.webp" src="/media/film.mp4"></video>
+          <button class="cinema__play" type="button" data-cursor="播放" aria-label="播放"><span class="play"></span><b>播放</b></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="install" id="install" data-scene="collection" data-theme="black"><div class="bg" aria-hidden="true"></div>
+      <div class="content wrap">
+        <div class="install__head"><h2 class="install__title serif-cn" data-split>装到你的 iPhone 上</h2><p class="install__note">不用 App Store，也不用付费开发者账号。</p></div>
+        <ol class="steps"><li class="step" data-reveal><span class="step__n display-it">1</span><h3>准备工具</h3><p>在手机上装好 SideStore 或 AltStore，或者在电脑上用 Sideloadly。</p></li><li class="step" data-reveal><span class="step__n display-it">2</span><h3>签名安装</h3><p>导入安装包，用免费 Apple ID 签名，装到 iPhone 或 iPad。</p></li><li class="step" data-reveal><span class="step__n display-it">3</span><h3>保持续签</h3><p>打开 Wi-Fi 自动续签（每 7 天一次），再开启自动本地备份。</p></li></ol>
+      </div>
+    </section>
+
+    <section class="siblings" id="siblings" data-scene="siblings" data-theme="night"><div class="bg" aria-hidden="true"></div>
+      <div class="content wrap">
+        <div class="siblings__head"><h2 class="siblings__title serif-cn" data-split>Picks 的另外两件小事</h2><a class="siblings__back" href="https://picks-studio.pages.dev/" data-leave="picks" data-cursor="进入"><span class="mark mark--sm" aria-hidden="true"><svg viewBox="0 0 156 156"><path d="M0 138.5 C27 106.5 61 79 100 79 C123 79 139 92 144 108 Q145.5 114 139.5 111 C132 104.5 116 103 104.5 111.5 C94.5 119.5 88 130 87.5 142 L88 156 L0 156 Z"/></svg></span>回到 Picks<span>→</span></a></div>
+        <div class="sibs"><a class="sib sib--pickup" href="https://picks-pickup.pages.dev/" data-leave="pickup" data-cursor="进入"><span class="sib__top"><img src="/media/icon-pickup.webp" alt="" width="56" height="56" /><span class="mono">日记</span></span><span class="sib__name display">Pickup</span><span class="sib__line serif-cn">把日子，拾起来。</span><span class="sib__go">↗</span></a><a class="sib sib--pickbank" href="https://picks-pickbank.pages.dev/" data-leave="pickbank" data-cursor="进入"><span class="sib__top"><img src="/media/icon-pickbank.webp" alt="" width="56" height="56" /><span class="mono">记账</span></span><span class="sib__name display">PickBank</span><span class="sib__line serif-cn">一句话，记一笔。</span><span class="sib__go">↗</span></a></div>
+      </div>
+    </section>
+
+    <footer class="footer" data-scene="footer" data-theme="night"><div class="bg" aria-hidden="true"></div>
+      <div class="content wrap footer__inner">
+        <div class="footer__top">
+          <p class="footer__bye serif-cn" data-split>做计划，说大白话。</p>
+          <div class="footer__cols">
+            <div><p class="mono footer__label">Picks 的应用</p><a href="https://picks-pickup.pages.dev/" data-leave="pickup">Pickup<span>日记</span></a><a href="#top" data-link aria-current="page">PickPlan<span>计划</span></a><a href="https://picks-pickbank.pages.dev/" data-leave="pickbank">PickBank<span>记账</span></a><a href="https://picks-studio.pages.dev/" data-leave="picks">Picks<span>工作室</span></a></div>
+            <div><p class="mono footer__label">本页</p><a href="#features" data-link>功能</a><a href="#details" data-link>细节</a><a href="#film" data-link>影片</a><a href="#install" data-link>安装</a><a href="/en/" hreflang="en">English</a></div>
+          </div>
+        </div>
+        <div class="footer__mark" aria-hidden="true"></div>
+        <div class="footer__base mono"><span class="footer__brand"><span class="mark mark--sm" aria-hidden="true"><svg viewBox="0 0 156 156"><path d="M0 138.5 C27 106.5 61 79 100 79 C123 79 139 92 144 108 Q145.5 114 139.5 111 C132 104.5 116 103 104.5 111.5 C94.5 119.5 88 130 87.5 142 L88 156 L0 156 Z"/></svg></span>© <span data-year>2026</span> Picks · 拾起生活的浪花</span><span>iPhone、iPad 与 iOS 是 Apple Inc. 的商标</span></div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="curtain" aria-hidden="true"><div class="curtain__inner"><img class="curtain__icon" alt="" width="72" height="72" /><p class="curtain__name display"></p><p class="curtain__line serif-cn"></p></div></div>
+  <script type="module" src="/src/product/main.js"></script>
+</body>
+</html>

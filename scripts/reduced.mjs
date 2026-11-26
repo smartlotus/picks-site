@@ -1,0 +1,12 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+const errs = []; p.on('pageerror', (e) => errs.push(e.message));
+await p.goto(process.argv[2] || 'http://127.0.0.1:5180/', { waitUntil: 'networkidle' });
+await p.waitForTimeout(2500);
+await p.screenshot({ path: '/tmp/picks-tools/shots/r-0.png' });
+await p.evaluate(() => scrollTo(0, document.querySelector('#pickplan').offsetTop + 400));
+await p.waitForTimeout(1200);
+await p.screenshot({ path: '/tmp/picks-tools/shots/r-1.png' });
+console.log('reduced errs', errs);
+await b.close();

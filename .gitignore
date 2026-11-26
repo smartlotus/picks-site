@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-products
+.wrangler
+.DS_Store
+products/*/public/media/film.mp4
